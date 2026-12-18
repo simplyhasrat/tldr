@@ -1,6 +1,7 @@
 # busctl
 
 > Introspect and monitor the D-Bus bus.
+> Some subcommands such as `capture`, `introspect`, `list`, `monitor`, and `tree` have their own usage documentation.
 > More information: <https://www.freedesktop.org/software/systemd/man/latest/busctl.html>.
 
 - Show all peers on the bus by their service names:
@@ -26,6 +27,10 @@
 - Retrieve the current value of one or more object properties:
 
 `busctl get-property {{service}} {{path/to/object}} {{interface_name}} {{property_name}}`
+
+- Set an object property using its D-Bus signature:
+
+`busctl set-property {{service}} {{path/to/object}} {{interface_name}} {{property_name}} {{signature}} {{value1 value2 ...}}`
 
 - Invoke a method and show the response:
 
